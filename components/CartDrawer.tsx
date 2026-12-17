@@ -54,7 +54,7 @@ export default function CartDrawer() {
         ref={panel}
         role="dialog"
         aria-modal="true"
-        aria-label="Cart"
+        aria-label="Basket"
         className={`absolute top-0 right-0 flex h-full w-full max-w-[420px] flex-col bg-card shadow-[0_8px_24px_rgba(0,0,0,0.12)] transition-[transform,visibility] duration-300 ease-[var(--ease-out)] ${
           isOpen ? "visible translate-x-0" : "invisible translate-x-full"
         }`}
@@ -70,7 +70,7 @@ export default function CartDrawer() {
         </div>
         {items.length === 0 ? (
           <div className="flex flex-1 flex-col items-start gap-3 p-4">
-            <p className="text-[15px]">Your cart is empty</p>
+            <p className="text-[15px]">Your basket is empty</p>
             <p className="text-[14px] text-ink-2">Search for a part or browse a department to add something.</p>
             <button type="button" onClick={close} className="btn btn-secondary">
               Keep shopping
@@ -116,8 +116,8 @@ export default function CartDrawer() {
               </div>
               <p className="mt-1 text-[13px] text-ink-3">
                 {toFree > 0
-                  ? `${formatPrice(toFree)} more for free delivery in town. Pickup is always free.`
-                  : "Free delivery in town on this order. Pickup is always free."}
+                  ? `${formatPrice(toFree)} more for free local delivery. Collection is always free.`
+                  : "Free local delivery on this order. Collection is always free."}
               </p>
               <a href={href} onClick={close} className="btn btn-primary mt-4 w-full">
                 Check out

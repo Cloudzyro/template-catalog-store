@@ -51,7 +51,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
     offers: {
       "@type": "Offer",
       price: p.price.toFixed(2),
-      priceCurrency: "USD",
+      priceCurrency: "GBP",
       availability: p.stock > 0 ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
       url: `${site.url}/p/${p.slug}/`,
     },
@@ -93,7 +93,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
           </div>
           <p className={`mt-4 text-[14px] ${p.stock === 0 ? "text-bad" : "text-ink"}`}>
             {p.stock === 0 ? (
-              "Out of stock at the store. Ask at the counter about a special order."
+              "Out of stock in the shop. Ask at the counter about a special order."
             ) : (
               <>
                 <span className="mr-2 inline-block size-2 rounded-full bg-good align-middle" aria-hidden />
@@ -105,7 +105,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
             product={{ slug: p.slug, sku: p.sku, name: p.name, brand: p.brand, price: p.price, kind: p.kind, tone: p.tone, stock: p.stock }}
           />
           <p className="mt-4 text-[14px] leading-[1.6] text-ink-2">
-            Order by 2 pm for pickup today. Free delivery in town on orders over ${site.freeDeliveryOver}.{" "}
+            Order by 2pm to collect today. Free local delivery on orders over £{site.freeDeliveryOver}.{" "}
             <Link href="/store/" className="link">Details</Link>
           </p>
           <section aria-labelledby="specs" className="mt-8">

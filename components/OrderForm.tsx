@@ -43,8 +43,8 @@ export default function OrderForm() {
     return (
       <div className="mt-8 max-w-[560px] rounded-[8px] border border-line bg-card p-6">
         <p className="text-[16px] font-medium">Order sent</p>
-        <p className="mt-2 text-[14px] text-ink-2">We&apos;ll email you within the hour (during store hours) to confirm a pickup time.</p>
-        <Link href="/" className="btn btn-secondary mt-4">Back to the store</Link>
+        <p className="mt-2 text-[14px] text-ink-2">We&apos;ll email you within the hour (during opening hours) to confirm a collection time.</p>
+        <Link href="/" className="btn btn-secondary mt-4">Back to the shop</Link>
       </div>
     );
   }
@@ -52,7 +52,7 @@ export default function OrderForm() {
   if (items.length === 0) {
     return (
       <div className="mt-8 max-w-[560px] rounded-[8px] border border-line bg-card p-6">
-        <p className="text-[16px] font-medium">Your cart is empty</p>
+        <p className="text-[16px] font-medium">Your basket is empty</p>
         <p className="mt-2 text-[14px] text-ink-2">Add items from any department, then come back here to send the order.</p>
         <Link href="/" className="btn btn-secondary mt-4">Browse departments</Link>
       </div>
@@ -83,10 +83,10 @@ export default function OrderForm() {
             <input className="field" name="phone" type="tel" autoComplete="tel" />
           </label>
           <label className="block text-[14px]">
-            <span className="mb-1 block text-ink-2">Pickup or delivery</span>
+            <span className="mb-1 block text-ink-2">Collection or delivery</span>
             <select className="field" name="fulfillment" defaultValue="Pickup at the counter">
-              <option>Pickup at the counter</option>
-              <option>Delivery in town</option>
+              <option>Collect from the counter</option>
+              <option>Local delivery</option>
             </select>
           </label>
         </div>

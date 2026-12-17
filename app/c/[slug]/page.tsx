@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const parent = c.parent ? getCategory(c.parent) : null;
   return {
     title: c.name,
-    description: `Shop ${productsIn(slug).length} items in ${c.name.toLowerCase()}${parent ? ` (${parent.name.toLowerCase()})` : ""}, with prices, ratings and stock at the store.`,
+    description: `Shop ${productsIn(slug).length} items in ${c.name.toLowerCase()}${parent ? ` (${parent.name.toLowerCase()})` : ""}, with prices, ratings and stock in the shop.`,
     alternates: { canonical: `/c/${slug}/` },
   };
 }

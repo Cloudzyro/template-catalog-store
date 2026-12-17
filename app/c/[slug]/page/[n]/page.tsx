@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!c) return {};
   return {
     title: `${c.name}, page ${n}`,
-    description: `Page ${n} of ${c.name.toLowerCase()} at the store.`,
+    description: `Page ${n} of ${c.name.toLowerCase()} in the shop.`,
     alternates: { canonical: `/c/${slug}/page/${n}/` },
   };
 }

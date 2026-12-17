@@ -1,11 +1,11 @@
 import type { CardProduct } from "./catalog";
 
 export const PRICE_BUCKETS = [
-  { id: "0-10", label: "Under $10", min: 0, max: 10 },
-  { id: "10-25", label: "$10 to $25", min: 10, max: 25 },
-  { id: "25-50", label: "$25 to $50", min: 25, max: 50 },
-  { id: "50-100", label: "$50 to $100", min: 50, max: 100 },
-  { id: "100-", label: "$100 and up", min: 100, max: Infinity },
+  { id: "0-10", label: "Under £10", min: 0, max: 10 },
+  { id: "10-25", label: "£10 to £25", min: 10, max: 25 },
+  { id: "25-50", label: "£25 to £50", min: 25, max: 50 },
+  { id: "50-100", label: "£50 to £100", min: 50, max: 100 },
+  { id: "100-", label: "£100 and over", min: 100, max: Infinity },
 ] as const;
 
 export const RATINGS = [4.5, 4, 3.5] as const;

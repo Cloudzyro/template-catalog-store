@@ -31,7 +31,7 @@ export default function BuyBox({ product }: { product: Item }) {
         </button>
       </div>
       <button type="button" className="btn btn-primary h-11 min-w-48 flex-1 sm:flex-none" disabled={stock === 0} onClick={() => add(item, qty)}>
-        {stock === 0 ? "Out of stock" : "Add to cart"}
+        {stock === 0 ? "Out of stock" : "Add to basket"}
       </button>
     </div>
   );

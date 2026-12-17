@@ -17,7 +17,7 @@ Slop level: light. The template was built against the skill's tokens from the st
 
 ## Direction
 
-- Product: a neighborhood hardware and home store's full catalog online, for people who know what part they need and want it at the counter today
+- Product: an independent Yorkshire hardware shop's full catalogue online, for people who know what part they need and want it at the counter today
 - Character: plain, dense, dependable
 - World: store aisles, shelf labels and the directory board by the door
 - Moments: the store directory board in the hero (dark sign, one row per aisle, live counts); the product drawings in their tones on the shelf grid
@@ -34,3 +34,5 @@ Slop level: light. The template was built against the skill's tokens from the st
 
 screenshot-2: Tools category page, filtered to in stock and sorted by top rated, with the sidebar filters
 screenshot-3: Product page for a cordless drill driver, with the shelf tag, stock, buy box and specifications
+
+UK rewrite (17 December 2026): Pennock & Sons, a hardware shop on Kirkgate in Otley; pounds including VAT, metric sizes (mm, litres, kg), UK product names (spanner, secateurs, plasterboard, taps), click and collect, basket, UK phone and postcode.

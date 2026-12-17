@@ -3,14 +3,14 @@ import { site } from "@/data/site";
 import { departments } from "@/lib/catalog";
 
 export const metadata: Metadata = {
-  title: "Store info",
-  description: `Hours, pickup, delivery and returns at ${site.name}, ${site.address.street}, ${site.address.city}.`,
+  title: "Shop info",
+  description: `Opening hours, click and collect, delivery and returns at ${site.name}, ${site.address.street}, ${site.address.city}.`,
 };
 
 export default function StorePage() {
   return (
     <div className="mx-auto max-w-[1400px] px-4 pt-8 sm:px-6">
-      <h1 className="text-[32px] leading-[1.15] font-medium tracking-[-0.02em]">Store info</h1>
+      <h1 className="text-[32px] leading-[1.15] font-medium tracking-[-0.02em]">Shop info</h1>
       <div className="mt-8 grid gap-10 lg:grid-cols-[minmax(0,1fr)_380px]">
         <div className="space-y-8">
           {site.services.map((s) => (

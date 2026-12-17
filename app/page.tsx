@@ -23,7 +23,7 @@ export default function Home() {
             <SearchBox size="lg" className="mt-8 hidden max-w-[520px] md:block" />
             <p className="mt-3 text-[14px] text-ink-3">
               {products.length} items in {departments.length} departments.{" "}
-              <Link href="/store/" className="link">How pickup works</Link>
+              <Link href="/store/" className="link">How click and collect works</Link>
             </p>
           </div>
           <AisleBoard />
@@ -71,7 +71,7 @@ export default function Home() {
       </section>
 
       <section className="mx-auto max-w-[1400px] px-4 pt-14 sm:px-6" aria-labelledby="services">
-        <h2 id="services" className="sr-only">Pickup, delivery and returns</h2>
+        <h2 id="services" className="sr-only">Collection, delivery and returns</h2>
         <div className="grid gap-8 border-t border-line pt-8 md:grid-cols-3">
           {site.services.map((s) => (
             <div key={s.title}>
@@ -90,7 +90,7 @@ function AisleBoard() {
   return (
     <figure className="rounded-[12px] bg-board p-5 text-board-ink shadow-[0_8px_24px_rgba(0,0,0,0.12)] sm:p-6">
       <figcaption className="flex items-baseline justify-between border-b border-white/10 pb-3">
-        <span className="text-[15px] font-medium">Store directory</span>
+        <span className="text-[15px] font-medium">Shop directory</span>
         <span className="font-mono text-[12px] text-board-ink/60">{site.address.street}</span>
       </figcaption>
       <ol className="mt-2">

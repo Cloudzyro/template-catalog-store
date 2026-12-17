@@ -27,9 +27,9 @@ export default function AddButton({ product, className = "" }: { product: CardPr
           tone: product.tone,
         })
       }
-      aria-label={`Add ${product.brand} ${product.name} to cart`}
+      aria-label={`Add ${product.brand} ${product.name} to basket`}
     >
-      Add to cart
+      Add to basket
     </button>
   );
 }

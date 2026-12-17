@@ -4,7 +4,7 @@ import SearchResults from "@/components/SearchResults";
 
 export const metadata: Metadata = {
   title: "Search",
-  description: "Search every item in the store by name, brand, department or SKU.",
+  description: "Search every item in the shop by name, brand, department or SKU.",
   robots: { index: false },
 };
 

@@ -32,11 +32,11 @@ export default function Header({ departments }: { departments: Dept[] }) {
         <SearchBox className="order-3 w-full md:order-none md:w-auto md:flex-1 md:max-w-[560px]" />
         <nav aria-label="Store" className="ml-auto flex items-center gap-1">
           <Link href="/store/" className="hidden h-10 items-center rounded-[6px] px-3 text-[14px] text-ink-2 hover:bg-raised hover:text-ink sm:flex">
-            Store info
+            Shop info
           </Link>
-          <button type="button" onClick={open} className="btn btn-secondary h-10 px-3" aria-label={`Cart, ${count} ${count === 1 ? "item" : "items"}`}>
+          <button type="button" onClick={open} className="btn btn-secondary h-10 px-3" aria-label={`Basket, ${count} ${count === 1 ? "item" : "items"}`}>
             <CartIcon />
-            <span className="hidden sm:inline">Cart</span>
+            <span className="hidden sm:inline">Basket</span>
             <span className="min-w-5 rounded-[4px] bg-raised px-1 font-mono text-[12px] tnum">{count}</span>
           </button>
         </nav>

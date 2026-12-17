@@ -103,7 +103,7 @@ export default function CategoryBrowser({ slug, initial, page, pages, total, pag
               ? "Filtering"
               : count === 0
                 ? "No items match"
-                : `Showing ${from} to ${to} of ${count.toLocaleString("en-US")} items`}
+                : `Showing ${from} to ${to} of ${count.toLocaleString("en-GB")} items`}
           </p>
           <div className="flex items-center gap-2">
             <button type="button" className="btn btn-secondary h-9 px-3 lg:hidden" onClick={() => setDrawer(true)}>
@@ -184,7 +184,7 @@ export default function CategoryBrowser({ slug, initial, page, pages, total, pag
             </div>
             <div className="border-t border-line p-4">
               <button type="button" className="btn btn-primary w-full" onClick={() => setDrawer(false)}>
-                {active && !all ? "Show items" : `Show ${count.toLocaleString("en-US")} items`}
+                {active && !all ? "Show items" : `Show ${count.toLocaleString("en-GB")} items`}
               </button>
             </div>
           </div>
@@ -242,7 +242,7 @@ function ActiveFilters({ filters, onChange }: { filters: Filters; onChange: (f: 
 }
 
 function priceLabel(id: string) {
-  return { "0-10": "Under $10", "10-25": "$10 to $25", "25-50": "$25 to $50", "50-100": "$50 to $100", "100-": "$100 and up" }[id] ?? id;
+  return { "0-10": "Under £10", "10-25": "£10 to £25", "25-50": "£25 to £50", "50-100": "£50 to £100", "100-": "£100 and over" }[id] ?? id;
 }
 
 function FilterPanel({ group, facets, filters, onChange }: { group: string; facets: Facets; filters: Filters; onChange: (f: Filters) => void }) {

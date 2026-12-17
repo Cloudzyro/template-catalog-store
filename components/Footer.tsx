@@ -43,7 +43,7 @@ export default function Footer() {
             ))}
           </dl>
           <p className="mt-3 text-[14px]">
-            <Link href="/store/" className="link">Pickup, delivery and returns</Link>
+            <Link href="/store/" className="link">Collection, delivery and returns</Link>
           </p>
         </div>
       </div>
